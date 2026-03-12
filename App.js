@@ -38,12 +38,12 @@ function LoginScreen(){
       <View style={styles.socialRow}>
 
         <TouchableOpacity style={styles.googleBtn}>
-          <Image source={require("./assets/google.png")} style={styles.icon}/>
+          <Image source={require("./assets/Google.png")} style={styles.icon}/>
           <Text style={styles.googleText}>Google</Text>
         </TouchableOpacity>
 
         <TouchableOpacity style={styles.facebookBtn}>
-          <Image source={require("./assets/facebook.png")} style={styles.icon}/>
+          <Image source={require("./assets/Facebook.png")} style={styles.icon}/>
           <Text style={styles.facebookText}>Facebook</Text>
         </TouchableOpacity>
 
@@ -77,17 +77,17 @@ function ExplorerScreen(){
       <ScrollView horizontal showsHorizontalScrollIndicator={false}>
 
         <View style={styles.category}>
-          <Image style={styles.categoryImg} source={require("./assets/piza.jpeg")}/>
+          <Image style={styles.categoryImg} source={require("./assets/pizza.png")}/>
           <Text>Pizza</Text>
         </View>
 
         <View style={styles.category}>
-          <Image style={styles.categoryImg} source={require("./assets/buger.jpeg")}/>
+          <Image style={styles.categoryImg} source={require("./assets/buger.png")}/>
           <Text>Burgers</Text>
         </View>
 
         <View style={styles.category}>
-          <Image style={styles.categoryImg} source={require("./assets/steak.jpeg")}/>
+          <Image style={styles.categoryImg} source={require("./assets/steak.png")}/>
           <Text>Steak</Text>
         </View>
       </ScrollView>
@@ -101,7 +101,7 @@ function ExplorerScreen(){
       <View style={styles.foodCardHorizontal}>
         <Image
           style={styles.rowImage}
-          source={require("./assets/pho.jpeg")}
+          source={require("./assets/pho.png")}
           />
 
       <View style={styles.foodInfo}>
@@ -114,7 +114,7 @@ function ExplorerScreen(){
   <View style={styles.foodCardHorizontal}>
     <Image
       style={styles.rowImage}
-      source={require("./assets/banh.jpeg")}
+      source={require("./assets/banh.png")}
     />
 
     <View style={styles.foodInfo}>
@@ -135,11 +135,11 @@ function ExplorerScreen(){
 
       <View style={styles.cardRow}>
         <View style={styles.foodCard}>
-          <Image style={styles.cardImg} source={require("./assets/bundau.jpeg")}/>
+          <Image style={styles.cardImg} source={require("./assets/shushi.png")}/>
         </View>
 
         <View style={styles.foodCard}>
-          <Image style={styles.cardImg} source={require("./assets/banhmi.jpeg")}/>
+          <Image style={styles.cardImg} source={require("./assets/haisan.png")}/>
         </View>
       </View>
     </ScrollView>
